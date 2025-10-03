@@ -9,7 +9,7 @@
 
 **本图标库仅限个人使用，若用于商业用途，相关风险与责任由使用者自行承担。**
 
-## 图标列表 ![total](https://img.shields.io/badge/total-86-blue) ![version](https://img.shields.io/badge/version-v1.1.1--beta-orange) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.04-purple)
+## 图标列表 ![total](https://img.shields.io/badge/total-86-blue) ![version](https://img.shields.io/badge/version-v1.1.1-green) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.04-purple)
 
 | Icon | Name & ID & Variants | Links |
 |---|---|---|
