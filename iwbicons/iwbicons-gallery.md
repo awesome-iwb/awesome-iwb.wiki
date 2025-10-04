@@ -124,6 +124,34 @@
 | <img src="https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@0.5x.png" width="40" height="40"> | **TimeNest** <br/>  ![default](https://img.shields.io/badge/-default-blue) ![bitmap](https://img.shields.io/badge/-bitmap-blue)  <br/> `timenest` | [![64x](https://img.shields.io/badge/-64x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@0.5x.png) [![96x](https://img.shields.io/badge/-96x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@0.75x.png) [![128x](https://img.shields.io/badge/-128x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy.png) [![192x](https://img.shields.io/badge/-192x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@1.5x.png) [![256x](https://img.shields.io/badge/-256x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@2x.png) [![384x](https://img.shields.io/badge/-384x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@3x.png) [![512x](https://img.shields.io/badge/-512x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@4x.png) [![640x](https://img.shields.io/badge/-640x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@5x.png) [![1024x](https://img.shields.io/badge/-1024x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacy@8x.png) |
 | <img src="https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@0.5x.png" width="40" height="40"> | **TimeNest** <br/>  ![default](https://img.shields.io/badge/-default-blue) ![vector](https://img.shields.io/badge/-vector-blue)  <br/> `timenest` | [![64x](https://img.shields.io/badge/-64x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@0.5x.png) [![96x](https://img.shields.io/badge/-96x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@0.75x.png) [![128x](https://img.shields.io/badge/-128x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized.png) [![192x](https://img.shields.io/badge/-192x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@1.5x.png) [![256x](https://img.shields.io/badge/-256x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@2x.png) [![384x](https://img.shields.io/badge/-384x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@3x.png) [![512x](https://img.shields.io/badge/-512x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@4x.png) [![640x](https://img.shields.io/badge/-640x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@5x.png) [![1024x](https://img.shields.io/badge/-1024x-white)](https://raw.githubusercontent.com/awesome-iwb/aiwb-iwbicons/refs/heads/master/icons/timenest/timenest-icon-legacyvectorized@8x.png) |
 
+## 贡献指南
+
+本图标库的图标均由 Douxiba 统一制作，不接受直接提交图标文件的 Pull Request。如需新增图标，请通过 **Issue** 提出申请。
+
+### 提交图标请求（Issue）
+
+请在提交 Issue 时，**务必包含以下内容**：
+
+1. **软件名称与简介**  
+   简要介绍该软件的用途或类型。并请附上软件的下载链接或开源仓库地址方便我们进一步审核。**请注意我们不接受非 Iwb 生态的软件图标请求（如 QQ、微信、网易云音乐等 icon）。**
+
+2. **图标资源文件**  
+   - 必须提供该软件的 **SVG**（Sketch 设计稿或 Figma 设计稿 URL 均可接受） 或 **PNG（确保主体清晰明了，图片尺寸至少 1024×1024）** 图标。  
+   - 若为 PNG，请尽量提供透明背景版本或纯色背景版本。
+   - 若为 PNG 且带有背景色，请尽量提交无圆角裁剪的版本。
+   - 文件可直接上传到 Issue 附件或以图床 URL 形式附上。
+
+3. **授权与同意情况**  
+   - 请说明该图标是否为**官方公开资源**，或已获得软件开发者的使用同意。  
+   - 禁止上传受版权或商标限制的图标素材。  
+
+4. **特殊要求（可选）**  
+   如果希望图标在样式、比例、配色上有特别处理，请在 Issue 中说明。但是我们不一定会听劝（
+
+### 沟通与反馈
+
+如对图标样式或项目方向有建议，也可通过 Issue 讨论，作者会根据项目规划与设计风格决定是否采纳请求。
+
 ## 友情链接
 
 - [**界面生态**](https://intereco.org.cn) - 国内最大的 PPTOS 创意社区。
