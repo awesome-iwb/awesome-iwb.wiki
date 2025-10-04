@@ -19,7 +19,7 @@
 
 **本图标库仅限个人使用，若用于商业用途，相关风险与责任由使用者自行承担。**
 
-## 图标列表 ![total](https://img.shields.io/badge/total-91-blue) ![version](https://img.shields.io/badge/version-v1.1.2--alpha-red) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.04-purple)
+## 图标列表 ![total](https://img.shields.io/badge/total-91-blue) ![version](https://img.shields.io/badge/version-v1.1.2--alpha-red) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.05-purple)
 
 > [!NOTE]
 > 我们为大多数图标提供了 .sketch 成图设计稿文件和 resources.sketch 资源设计稿文件。资源设计稿包含了设计该图标时所用到的所有素材（包括原版图标，配色方案等）。如果您需要自定义尺寸的图标，请自行下载设计稿手动导出。注意：部分图标的设计稿应项目所有者要求，不开放对外下载渠道。（WIP）
