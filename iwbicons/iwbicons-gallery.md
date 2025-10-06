@@ -33,7 +33,7 @@
 
 
 
-## 图标列表 ![total](https://img.shields.io/badge/total-105-blue) ![version](https://img.shields.io/badge/version-v1.1.2--beta-orange) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.05-purple)
+## 图标列表 ![total](https://img.shields.io/badge/total-111-blue) ![version](https://img.shields.io/badge/version-v1.1.2-blue) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.05-purple)
 
 > [!NOTE]
 > 我们为大多数图标提供了 .sketch 成图设计稿文件和 resources.sketch 资源设计稿文件。资源设计稿包含了设计该图标时所用到的所有素材（包括原版图标，配色方案等）。如果您需要自定义尺寸的图标，请自行下载设计稿手动导出。注意：部分图标的设计稿应项目所有者要求，不开放对外下载渠道。（WIP）
