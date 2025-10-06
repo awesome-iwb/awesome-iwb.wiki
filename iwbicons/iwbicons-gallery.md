@@ -4,7 +4,7 @@
 
 # IwbIcons
 
-> An open, free-to-use icon library for the Iwb ecosystem.
+> An open, free-to-use icon library for the Iwb ecosystem. <br/> 开放、免费且自由的Iwb生态图标库，由 Awesome Iwb 出品。
 
 </div>
 
@@ -18,6 +18,9 @@
 如发现未经授权的使用，我们将有权在 IwbIcons 中下架相关图标，并要求您替换为其他图标。
 
 **本图标库仅限个人使用，若用于商业用途，相关风险与责任由使用者自行承担。**
+
+> [!NOTE]
+> 想要非 Iwb 生态软件的同风格图标吗？[XibaIcony](https://github.com/douxiba/XibaIcony) 是 IwbIcons 的延伸项目，皆在用 IwbIcons 的风格制作非 Iwb 生态软件的图标，且对 Linux 用户友好。
 
 ## 速览
 
