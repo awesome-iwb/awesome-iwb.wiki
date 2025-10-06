@@ -4,7 +4,7 @@
 
 # IwbIcons
 
-> An open, free-to-use icon library for the Iwb ecosystem. <br/> 开放、免费且自由的Iwb生态图标库，由 Awesome Iwb 出品。
+> An open, free-to-use icon library for the Iwb ecosystem. <br/> 开放、免费且自由的 Iwb 生态图标库，由 Awesome Iwb 出品。
 
 </div>
 
