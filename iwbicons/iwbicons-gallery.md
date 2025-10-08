@@ -63,7 +63,7 @@ A：这些是图标的 Tag。一个图标一般拥有多个 Tag，用来指示�
 
 A：来 Awesome Iwb Developers 群，群号 `1004548404`，记得备注你的项目名称或 GitHub 开源仓库地址，否则我们不会放你进来（除非你是被 Douxiba 邀请的）
 
-## 图标列表 ![total](https://img.shields.io/badge/total-118-blue) ![version](https://img.shields.io/badge/version-v1.1.3--alpha-red) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.08-purple)
+## 图标列表 ![total](https://img.shields.io/badge/total-123-blue) ![version](https://img.shields.io/badge/version-v1.1.3--alpha-red) ![latest_update](https://img.shields.io/badge/latest__update-2025.10.09-purple)
 
 > [!NOTE]
 > 我们为大多数图标提供了 .sketch 成图设计稿文件和 resources.sketch 资源设计稿文件。资源设计稿包含了设计该图标时所用到的所有素材（包括原版图标，配色方案等）。如果您需要自定义尺寸的图标，请自行下载设计稿手动导出。注意：部分图标的设计稿应项目所有者要求，不开放对外下载渠道。（WIP）
